@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-05T18:08:18.273369+00:00",
+    "last_updated": "2026-12-06T00:13:16.900091+00:00",
     "notes": "Seed history assembled from public release tables (TradingEconomics, Investing.com economic calendar, NBS/PBOC releases, x-rates.com). A few series carry known data-quality flags — see per-series 'flag' field. Auto-refreshed on schedule via GitHub Actions using akshare.",
     "sources": [
       "tradingeconomics.com/china",
@@ -5258,11 +5258,11 @@
           "desc": "A private-sector survey of factory activity skewed toward smaller, export-oriented firms; above 50 signals expansion.",
           "threshold": 50,
           "refresh": {
-            "attempted_at": "2026-12-05T18:05:34.097192+00:00",
+            "attempted_at": "2026-12-06T00:10:37.059387+00:00",
             "status": "refreshed",
             "expected_month": "2026-11",
             "latest_observation": "2026-11",
-            "last_success_at": "2026-12-05T18:05:34.097192+00:00",
+            "last_success_at": "2026-12-06T00:10:37.059387+00:00",
             "last_success_source": "https://tradingeconomics.com/china/manufacturing-pmi",
             "errors": [
               "https://yun.ccxe.com.cn/api/index/pro/cxIndexTrendInfo attempt 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
@@ -54162,6 +54162,13 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVHlUTjducHJmRDJ1WGdFQ0kwYWNvNTg4cmZlU3hFR1lYb2ZadXJYcW1XSGlSbW5uNFo4SVYzOHFWdmFwQWNEcGw1SnVxM24zVU5GZ25PeWladkszT2xUd19OYThBb0k5MjlacTZnMkUxeDdsMVFUUE9BNFFxN2RBSHZHNDFUQXloMzlvSjF4a0tfNGZpZWQweXNidTNCSGw4WnNIWWU1Qk5hUnVyUlE?oc=5"
     },
     {
+      "headline": "Primary Drivers of the Chinese Economy",
+      "summary": "",
+      "source": "Investopedia",
+      "date": "2026-12-02T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkZxRE0zREJoLXI4dDhleUV5YjhGRHBXVVNIOGJUczBud3llcm51MklxU21Md0VSbFJBT3Q0Z19xaVlmSkNrWU5Lbmd6MHd4bkJ5WkdjVExFN2JiYTlwekl2MUdDYWpjenRRU3cxNmlCQllBVzlxWENIeW81dm04NmQtT0dIT2Q0ZGV4UF8tY3VKSnNSaTZFN2EzUEFWQQ?oc=5"
+    },
+    {
       "headline": "China’s communists have too much faith in the stock market",
       "summary": "",
       "source": "The Economist",
@@ -54288,13 +54295,6 @@
       "url": "https://www.scmp.com/news/china/politics/article/3376088/no-warning-no-mercy-why-china-moved-fast-topple-chen-jining"
     },
     {
-      "headline": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
-      "summary": "",
-      "source": "CNBC",
-      "date": "2026-11-27T10:07:47+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUs2ZGhWWGZ4dmxhN1NMMUlJMTJsVXJXQ1RlT1g0NXdQanJVczJ5djBtaGtBajh4ekxnN0JKQjBjTzBHWDNmZXR3cVVnaGpnZW5Fb0R0dGJMa05oYm5oU3hFYkFTNWlMTFlNOHJVdU1CdUJnTVgtTWlaYmtuTUc5TjVtY9IBiAFBVV95cUxPQW92NkJ5MlkwUXJzdzBoYVY5Mzh3TFQ2VjFHN2txazJUc1gxVjVrSzlNWUQ5VVVtdVNwQzhsWjE5WFVVdHBITXpNbFdBY0ctSElyekNOLWNraW5odmxtZ3hCODJuZ1VVSUYwSHNwMmJya3FvU3NoakthQ0IzdTZoNGkyTWV3QktO?oc=5"
-    },
-    {
       "headline": "China cabinet calls for greater role by 'national team' investors to steady sinking markets",
       "summary": "",
       "source": "Reuters",
@@ -54307,6 +54307,13 @@
       "source": "Reuters",
       "date": "2026-11-27T09:24:38+00:00",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSHpmejM1NzdYLTVadGZMS3JuU3pyb1dpZTlIWHNkLTdCWm0td3ZCU1pnSmExd3FES3o4MFFrRG52WUI5TlYtRjlMOEktdm05ZV9qbUZ1MGY0bXlvbXVTeFFOYkZfd2NnRGRUczJselg3S192Qng0NW5JMDNXM2xvVXNvTFJxQ1FhckxzbDFfRWtvLWRDNVFlSnE4b0NxZENsc0FaSXVVMnN0cmc?oc=5"
+    },
+    {
+      "headline": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
+      "summary": "",
+      "source": "CNBC",
+      "date": "2026-11-27T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUs2ZGhWWGZ4dmxhN1NMMUlJMTJsVXJXQ1RlT1g0NXdQanJVczJ5djBtaGtBajh4ekxnN0JKQjBjTzBHWDNmZXR3cVVnaGpnZW5Fb0R0dGJMa05oYm5oU3hFYkFTNWlMTFlNOHJVdU1CdUJnTVgtTWlaYmtuTUc5TjVtY9IBiAFBVV95cUxPQW92NkJ5MlkwUXJzdzBoYVY5Mzh3TFQ2VjFHN2txazJUc1gxVjVrSzlNWUQ5VVVtdVNwQzhsWjE5WFVVdHBITXpNbFdBY0ctSElyekNOLWNraW5odmxtZ3hCODJuZ1VVSUYwSHNwMmJya3FvU3NoakthQ0IzdTZoNGkyTWV3QktO?oc=5"
     },
     {
       "headline": "China’s State Council considering more measures to bolster flagging stocks",
@@ -54391,13 +54398,6 @@
       "source": "The Economist",
       "date": "2026-11-23T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkZ6Q3FPbzIwSDBQVnY3SFc0Y0tDSUlXdzNLLXBLMzdwYkZBaXAxYUN1cTRLYjg4THVtVk1od3ZvSFpUNGdwaEs3ZVBkelZDMkJWc3hnR25yRV9nbi1iMkVFWDItNmtXLTViOXRmLThxSG5fZ3VzV1I1VnJIQUlJTU05bE5Cc1UyNF9uN3hlYW50U1NKYUpPTmhmMkw?oc=5"
-    },
-    {
-      "headline": "China wanted families to put savings in shares not homes — then markets fell",
-      "summary": "",
-      "source": "Financial Times",
-      "date": "2026-11-23T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa0hjaURGMW5BTlZHUS1iS1RsTC1uZExaQWhjbXpEdVBJdjc5VFVBcFBTeU1JenJoQ3A1dmdpSHFCVlRia2s2amptaTFCbGZEeldVVDI0MmRCd2FqVTBLLUtmem5FYlFTWC1BejdHUXZLa09qY0xDeklEeTQ3UnBxblE5ODc?oc=5"
     },
     {
       "headline": "Chinese exchanges ease margin trading requirements to aid stock markets",
@@ -54510,6 +54510,13 @@
       "source": "The Economist",
       "date": "2026-11-19T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcDV6c3lGUngyMDRuWXBtNERZZFhpQktSNi1Gbm5uMVVRNmxXaHBSaXNCdnBQSF90WEJaeU1QNTluT3p1YmtFbUlmMFZPQzEwMHZRQjJWWTYtcDNpanVYUXJ6WEZiTzdwUWFuQ1Y4RHlCa1VoM3BDMjA4c1l1aTlmb0x2czUtQ3JRQmNUSHVuR0tpRm0tMWdmSGFSWncxVnJNODg5Z3lBM0c?oc=5"
+    },
+    {
+      "headline": "AMD shares slide as report says China links could invite US scrutiny",
+      "summary": "",
+      "source": "Reuters",
+      "date": "2026-11-19T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGVGbWc5MzZvYkJfQTdMMHBzZllhb3dnNzYydUFXOEpWOHNuRVppNnkyVEdldnp0Z1pMX3B1NlNOVGpPOTJFTE1qcTNFUFJOZjRoQTNfbk5DcUZmZ3dlN1MtUXRMblp4MFNPdnR6d1BjRUxXbkI4RHdLSm82MDJiRFVOQVJ6MGhRSEhYdEQtYVB6RVdoZjBvbWg5Z1BZY0Jrbno4THFVdUg5MEhIQml0TEJLWQ?oc=5"
     },
     {
       "headline": "China’s two-tier economy is dividing society",
@@ -54659,6 +54666,13 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYlhRbEROWDNNT2N0RGJHMDJwaGJ3WjFhdVhPMW1Rejcwc3VyS1hzMy1SdU5sZDVuUGN6Vi1WZGlKUnQ3RzlUV3ZsSDBfOXQ2QzNCNmVJdVBzR2F3WFJGTDREQmR1MVJlaW1wcTF5d0VKLTE1c3d0dWtkTUVhX256NW1vbHpEWWVCSHAxREZ3clc0SlVCMkx6bjA3RkJNY3pjUjEwRFFoUXpZVGFWdEU3TtIBtgFBVV95cUxONkg0M2NHZE1HU1hnQ2x2QnVwZlhMMmRWaENPdFN5TUstSzAwUFhIYTduN1czd1FDNHUzbV8zOEdVZWR2T0luOTIyWnhoa0tscmZQMFBCTS1pMWo5RXlBQVVQUC1rOWp0UW1rWTBiamxqN1hPQjUwaWxZZGQxSUhST1FUYWc3d2VveDdnb3VtRVdZZTQ0R2JvNzBYenJZN3FzcVp1ZE1IVk1iUGRNUmhIczBnQ01wZw?oc=5"
     },
     {
+      "headline": "China’s Trade Surplus Surged Past $1 Trillion in October",
+      "summary": "",
+      "source": "WSJ",
+      "date": "2026-11-11T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNEdJRlEzYnZIbVRkWi1rc252aE9SbXdwZDVnWGwtVnhfNzBKMWJRUHZDdWJlZno4MC1WVFhKc3JMQ05IUjFQQjlMcmd2QVBYNFhFaDZmMXo2WlgzU2hhQm1FYm9zZXRoLWdRazFLdUVkOXU5eU83X0VNNjNQVzhZZmpDS25FTDVSQlk1TjZtUlpZcnJZN0VaR0Nfbw?oc=5"
+    },
+    {
       "headline": "China’s trade surplus surpasses $1 trillion for a 2nd straight year, as exports surge 35%",
       "summary": "",
       "source": "AP",
@@ -54706,13 +54720,6 @@
       "source": "The New York Times",
       "date": "2026-11-09T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR3p6ZVB0VVFMcEYtamViZXlQRERkRW8yb3lmSkdLcXhab18xaE9fd0NDdUlVNkQ0ZDNLUFF0WXZSOERaTEhTRzNOYkV3T284X1VhdXktNjF1Ml9YNDFjWGJvSXE3OG90VWdUaW1YX2J1VkxySDdxRHAyNlFNdU85RlRvYw?oc=5"
-    },
-    {
-      "headline": "China’s Trade Surplus Surged Past $1 Trillion in October",
-      "summary": "",
-      "source": "WSJ",
-      "date": "2026-11-09T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNEdJRlEzYnZIbVRkWi1rc252aE9SbXdwZDVnWGwtVnhfNzBKMWJRUHZDdWJlZno4MC1WVFhKc3JMQ05IUjFQQjlMcmd2QVBYNFhFaDZmMXo2WlgzU2hhQm1FYm9zZXRoLWdRazFLdUVkOXU5eU83X0VNNjNQVzhZZmpDS25FTDVSQlk1TjZtUlpZcnJZN0VaR0Nfbw?oc=5"
     },
     {
       "headline": "China's trade surplus soars past $1 trillion as AI boom powers exports",
