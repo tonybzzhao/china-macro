@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-08T20:33:59.627264+00:00",
+    "last_updated": "2026-12-09T05:55:25.861400+00:00",
     "notes": "Seed history assembled from public release tables (TradingEconomics, Investing.com economic calendar, NBS/PBOC releases, x-rates.com). A few series carry known data-quality flags — see per-series 'flag' field. Auto-refreshed on schedule via GitHub Actions using akshare.",
     "sources": [
       "tradingeconomics.com/china",
@@ -5258,11 +5258,11 @@
           "desc": "A private-sector survey of factory activity skewed toward smaller, export-oriented firms; above 50 signals expansion.",
           "threshold": 50,
           "refresh": {
-            "attempted_at": "2026-12-08T20:31:13.374624+00:00",
+            "attempted_at": "2026-12-09T05:52:37.678283+00:00",
             "status": "refreshed",
             "expected_month": "2026-11",
             "latest_observation": "2026-11",
-            "last_success_at": "2026-12-08T20:31:13.374624+00:00",
+            "last_success_at": "2026-12-09T05:52:37.678283+00:00",
             "last_success_source": "https://tradingeconomics.com/china/manufacturing-pmi",
             "errors": [
               "https://yun.ccxe.com.cn/api/index/pro/cxIndexTrendInfo attempt 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
@@ -7722,6 +7722,10 @@
             {
               "date": "2026-10",
               "value": 0.7
+            },
+            {
+              "date": "2026-11",
+              "value": 0.6
             }
           ],
           "desc": "The year-over-year change in prices paid by consumers for a basket of goods and services."
@@ -9233,6 +9237,10 @@
             {
               "date": "2026-10",
               "value": 5.7
+            },
+            {
+              "date": "2026-11",
+              "value": 5.3
             }
           ],
           "desc": "The year-over-year change in prices producers receive for their output, an early signal of inflation or deflation pressure working through the economy."
@@ -54107,6 +54115,20 @@
   },
   "news": [
     {
+      "headline": "SEC Charges 26 Traders, Alleging They Helped in U.S.-Listed China Stock Frauds",
+      "summary": "",
+      "source": "Barron's",
+      "date": "2026-12-08T23:57:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwYlh4d291NGlNdVhxWDhmSmpzZjZGWmNHZ2pxMHBmUjJHd3BHZ3ZzbmhFTDhhMjAxY1QzaUZuVjhidFRfX3MyaEZsY3BkMUhyNmdQbHowV21FTldSbGFBTjNCLS1kSFVLalhJdnVLOVFCQQ?oc=5"
+    },
+    {
+      "headline": "New Article | China’s Economy in 2027: What to Watch at the Central Economic Work Conference",
+      "summary": "",
+      "source": "Asia Society",
+      "date": "2026-12-08T19:55:06+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY25TSlg4NUNkYWFDX29qY2VuVzBUWG9ZS2RtTDdhVjNJUE9ETzJaX01QNlJlQ2tLdy1RdWtxSVliVVRPR1o3b0w1X2hWY1c0VU0xaU81TlBZS3IzTHU4VjZPOUZRS29XaV9icjZWcVktNkNjS2lCdFc4Z1AxWGd4VVJHS29MM0ZBSGc1dGNvLUM3VTBWbGM0SlhUMXBjLUUyWlpSNXlZaG1DVV9PTTU5ZW43VnY5cGc?oc=5"
+    },
+    {
       "headline": "Why China's Stock Market Can't Keep Up With India's",
       "summary": "",
       "source": "Bloomberg",
@@ -54121,11 +54143,25 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV1hoYURHU0hCSnNvMXdiUjZlSVFJaEk3dUdnOWUyeFYzdUpTX21ReC1oNEctRFJqUk9YUEt5dWhPQUVOZDktbUREOTV2RHJiajE1YXlobXQ1V1hIT2xjLVNTX19yZTJ6Z1RObG5yeUxaMVlQM0dQS3pWU2VpNGV1RjRQeWVKNWU5Slp3WmotUmk0T0dx?oc=5"
     },
     {
+      "headline": "Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks",
+      "summary": "",
+      "source": "Reuters",
+      "date": "2026-12-08T16:27:32+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGtlMG9yQlNOWW5uTS1qS3FCRkEtZFlfOTdjZVhGUGRVa3dfclhNT3Q4M3RSQ3NlSHNSVjZ6NWNtX2dOMUo5bV9LVW1rcjY0Q0NzNTVtanVpVFplNkw2YXhXS3p1OHZzdnN0MXVWZWRYZ0N4QWU2TUtOUnpEaEN4cUdIaGQxcW1PQXZqODhlczlkU0xXdjV3dnhvd1V3bVhKaDZiMDg0dUdPVnVOYjkw?oc=5"
+    },
+    {
       "headline": "China’s subsidies fuel global industrial policy arms race, report finds",
       "summary": "China spends more on subsidies and other forms of industrial policy than any country in the world, although other nations, including the United States, are slowly narrowing the gap in a race for competitiveness that is r",
       "source": "South China Morning Post",
       "date": "2026-12-08T11:00:12+00:00",
       "url": "https://www.scmp.com/news/china/article/3377200/chinas-subsidies-fuel-global-industrial-policy-arms-race-report-finds"
+    },
+    {
+      "headline": "China's December gasoline exports likely to rebound, diesel steady, sources say",
+      "summary": "",
+      "source": "Reuters",
+      "date": "2026-12-08T09:05:03+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdDdLd3YyMmhHRkVuUUQ4eVM4VHRybDQtZ2FTYkc0cFRrSWRVNFZ6LWtCYkhGMTlaZnM0TWtqdHI0MFU0N0M5NlhES1NxTXIxck5NLW1hRENjZ3l5RFphMVJOWmNzSGQyZ1RDaU5OUHF5RlBFX0VPeDhvQVBZVWtSSno3dWI3Yzc4TGFXQ21fanFfTklHczdjSl9OaVF3SUppOXpFMHFDcWpsRVRmUE9SalhzNlBuVTRQTWs2ZjR3eUdqWU0?oc=5"
     },
     {
       "headline": "December Politburo meeting readout",
@@ -54233,7 +54269,7 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0Fqb2NORmFzXy1KRGtSaDJqSDcxdTN2REJIOG43Y2ZCM19rMFZvY1lNeHBNMWhlRGRxZWNnVGdJODExWmw4TFNjdndGc05tNUJUMUxfTXlBZDlpNWNjN2lwbDd3YVZMbEJBRC12bmNHRDZJWVF6Mkh5VGhoQTlkcFNEWXo1NlFPMzVhTlJrVHJNU2RPTkppU0FSTkZ4dkhIRm5xblg1UDE5d1F3ZE14UzJ2aEEwek8yTDVRVHRn?oc=5"
     },
     {
-      "headline": "China Set to Map Out 2027 Economic Plans Under US Tech Curbs",
+      "headline": "China Set to Map Out 2027 Economic Plans Under US Tech Pressure",
       "summary": "",
       "source": "Bloomberg",
       "date": "2026-12-04T05:37:00+00:00",
@@ -54245,13 +54281,6 @@
       "source": "Bloomberg",
       "date": "2026-12-04T04:33:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFh1NFJKc1FHdlJRNFdlcnJiX2dkMGpqd1BjMllpZC1oTmhScmtYelVZZFMyck5hZktteHM3VE5hYkFGaHdsYjRMNE45N1Y4SGlIc0NkUGdFc19sWW12ODVTNEZkM2lqNlRQRy03bkxrZUhzMlQ2M0tKTXh5YlJkcHVncWdPTm9xdWc1TloxTTFPdi0wYTRob1VaaVY5OTctODMtemRrSWlFN3BCM1R3M3I0SQ?oc=5"
-    },
-    {
-      "headline": "China techs look great, but broader market has a long way to go: Russell Investments",
-      "summary": "",
-      "source": "CNBC",
-      "date": "2026-12-04T04:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaExHMkVuak5JZS1PVUxiMldUdngwbU13WkVjYjU5dkNfelpGN3FfdUNhRVpHWnJ1b3VUdU82dU43RlFjNVAwb2tIWWhBTkN6aUdQc2xyY1dDenk5VGwtOGN0ZUt4NW4xdm0yYXY3eEEyM2otNWpMazVtbUNpR2gzRHlHOTV4bzdQbFVyS1hVel9Qdw?oc=5"
     },
     {
       "headline": "Amundi is bullish on China's economy, but wary of its stocks",
@@ -54338,6 +54367,13 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdE04NS0yMDFySlNwZDRFLXpBRVJTZlg2d1BzYjhGbFF5ZXJTMzJObzJ5eGdIbUFhNlctQWM2dm9PNE5ROWpEcUI3b2NIeGJIV2VoN1REbXZLTk9BdjJSbXlDSnF3cFBTZ3p3SHcyb1cxbW8zQVM4VW5nR3pvQ29FYjM3VGUtbmRHV3BzUEZvNnc3N1FJTkVva3NqalliMFhka0E?oc=5"
     },
     {
+      "headline": "China imposes export controls on certain robots, Unitree shares plunge",
+      "summary": "",
+      "source": "Reuters",
+      "date": "2026-11-30T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU2cyTUhIUVZYOFFVNDQ3a09XaVp3V1ZRUUNtX2dEZFRESHVKVXFhXzNMX3MwZ2hLX2R3Y2ZUQWt3SjBlOWlDS3draTVKV2k1Q0hQVGJrOWtadGJRSW9xT0F3NlZjVFNlcWpZYXplRy1HZ0tXX2hlNjJiNElWdkI2RlNFRHFIS0F6NjYwcDBpeHlRZ3B5TFhDUVBR?oc=5"
+    },
+    {
       "headline": "Foreigners in Shenzhen: the outsiders inside China’s hyper-modern city",
       "summary": "After 15 years in China, entrepreneur Yoann Boudou is still very French. He drinks a double espresso in the mornings, without any fancy toppings. At his regular Tim Hortons in Shenzhen, the barista has created this optio",
       "source": "South China Morning Post",
@@ -54382,16 +54418,9 @@
     {
       "headline": "China stocks surge most in two years as Beijing vows stronger market support",
       "summary": "",
-      "source": "Yahoo Finance",
+      "source": "Reuters",
       "date": "2026-11-27T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONGNXdUhLb3NNTUhsbjNxMjUxeno3cGNlVU5LbThqU09QLTJxQ2lRemYxREtuMFlhVnlRMXVDOHZKdkZWRDVUc053Mng0VFFrRjREdnBEOUZlWTd6cGZLQmJZeHNqRVRIMXpqbTlPRGFTclFIWUNxcV9EVGNJeEU1UGNWc1RkZEhfV3VPOWp4WG5MNWswNTRJ?oc=5"
-    },
-    {
-      "headline": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
-      "summary": "",
-      "source": "CNBC",
-      "date": "2026-11-27T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUs2ZGhWWGZ4dmxhN1NMMUlJMTJsVXJXQ1RlT1g0NXdQanJVczJ5djBtaGtBajh4ekxnN0JKQjBjTzBHWDNmZXR3cVVnaGpnZW5Fb0R0dGJMa05oYm5oU3hFYkFTNWlMTFlNOHJVdU1CdUJnTVgtTWlaYmtuTUc5TjVtY9IBiAFBVV95cUxPQW92NkJ5MlkwUXJzdzBoYVY5Mzh3TFQ2VjFHN2txazJUc1gxVjVrSzlNWUQ5VVVtdVNwQzhsWjE5WFVVdHBITXpNbFdBY0ctSElyekNOLWNraW5odmxtZ3hCODJuZ1VVSUYwSHNwMmJya3FvU3NoakthQ0IzdTZoNGkyTWV3QktO?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWxqTUV2X2RZam8zVGVSY2ZFTzRLQkxKYjdBUVJvR1dIOVlaczllTWRmay1FM3pMOHk5SlBjYkhxaDZ4YmJXbWM3NFpSRDBuWWs3T05QS2hZU2FoVzluTzJTMVFjQmhVS3B3a3ZQSXlOc0JKLV92RHZiNFZoNUlXUW5MMk1ncnpDXzVsMnhpTGx4OWpOVnpCNjlWRlJCa1Bp?oc=5"
     },
     {
       "headline": "China’s Cabinet Stresses Market Support in Rare Midday Statement",
@@ -54401,11 +54430,11 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQak5CQ2hzYk9WT0pEN2JpTjdqdU81V2pWSkxEVmdVcy11NDhqX0RfRngwU3ZXczl6dXFkZXg3aEpPakM2ZTY4QXNJVlpiVEJ2MUs0bUF0MzVJUXd3dWtvWFJna2U2aVhYbTNmM3o1UmZBaGxZRzVCS0JwS1FMYVlUSmltWE1GTkkwdmhxMG5xYi1sNDBDLURIVExoODFYVVhHZkdaa1VyUnFTLTNw?oc=5"
     },
     {
-      "headline": "Chinese shares soar after Beijing signals more support",
+      "headline": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
       "summary": "",
-      "source": "Financial Times",
+      "source": "CNBC",
       "date": "2026-11-27T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcWowSjlHYjJuRTFKeTM5LUJnVmRqMEtXVktHOFNUQjZrUXFwWVNWTEt1d0FSdHZObTEyWHA2d01pUklZMm5vNGplZUZyc25aTDREVGphS1dQck9Cb19lUVAwUkFxbjRPWEJKT1hXRUVCODBJSlBCY0p4emh1T29KMUVBS08?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUs2ZGhWWGZ4dmxhN1NMMUlJMTJsVXJXQ1RlT1g0NXdQanJVczJ5djBtaGtBajh4ekxnN0JKQjBjTzBHWDNmZXR3cVVnaGpnZW5Fb0R0dGJMa05oYm5oU3hFYkFTNWlMTFlNOHJVdU1CdUJnTVgtTWlaYmtuTUc5TjVtY9IBiAFBVV95cUxPQW92NkJ5MlkwUXJzdzBoYVY5Mzh3TFQ2VjFHN2txazJUc1gxVjVrSzlNWUQ5VVVtdVNwQzhsWjE5WFVVdHBITXpNbFdBY0ctSElyekNOLWNraW5odmxtZ3hCODJuZ1VVSUYwSHNwMmJya3FvU3NoakthQ0IzdTZoNGkyTWV3QktO?oc=5"
     },
     {
       "headline": "VIEW China markets surge as Beijing unleashes 'national team'",
@@ -54429,6 +54458,13 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2JvNExkZlZNQVJPMldGVkF6ZE9yV29rQXdHMElmRTNRZVR0Y3RxM2ZKYVJ4T2gzWjFjRWVvRWNvX0V3aHlEQkRHVmNkM1NDODZ0b3FkTk83SjUydjlJaXZXY0JnWGtXeUVXRVZDblBvMVpHcF9yallHVjk5a0VycWV2R3JHNFZQd3VzLWlfdFNZY1djTi00MXZNOEJ3LVFwcnprdFdvUXp1d2xXWEV3amVXZ2NHVVpqT2piWXdoSDFiOEl4WXYyeGQtaXBqSnBxMmUtUW9n0gHWAUFVX3lxTE8zWFhYWGh3OVlMZzJEblNkMVNVaElDbWtJc3hpTnlZanFxRjhYX0NCclBjbW5CMFFLbGZhbkxxbzFVbzJuU29rYmJnMGtZYV83WWotSWVKeTdQUmVOTENnQ1N2ZFJVaEoxR0pFRGdxLXZIRGQ4eHlPbTlHQ1dWcHF0TXVPS0hEVEd2T1JxaEdOSnRJUUdCSnZVd0w1QlFPWDUxMjJoMTJuVktQcFRnOE9nc0xCSFd4bWxBdzdIcTNrNDh3Q2kwMEt2WC1xTnY2bU8zTmY2OUE?oc=5"
     },
     {
+      "headline": "Chinese shares soar after Beijing signals more support",
+      "summary": "",
+      "source": "Financial Times",
+      "date": "2026-11-27T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcWowSjlHYjJuRTFKeTM5LUJnVmRqMEtXVktHOFNUQjZrUXFwWVNWTEt1d0FSdHZObTEyWHA2d01pUklZMm5vNGplZUZyc25aTDREVGphS1dQck9Cb19lUVAwUkFxbjRPWEJKT1hXRUVCODBJSlBCY0p4emh1T29KMUVBS08?oc=5"
+    },
+    {
       "headline": "Huawei guilty on 10 counts in US trial; Nvidia’s Jensen Huang returns: SCMP’s 7 highlights",
       "summary": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of o",
       "source": "South China Morning Post",
@@ -54443,18 +54479,18 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUcwQ3JjLUlNWjhSZnFuYWMzVEFGd0RMR2lZT2VmWUdBejNHckpxbWFSb0lsTUNuTzktdm9qTk94eTgxMXFRQkplOTdZZkFDSEVaUkVZcWFfb1lEMTNEVzFHd013bXhoRFU4ajZjOTB0UXFhM1FacVliRVdqcFY5dG11UURVYmFZang5ZEpaZEVCazhBMjFz?oc=5"
     },
     {
-      "headline": "Without reform, China’s AI push could worsen economic imbalances: S&P economist",
-      "summary": "",
-      "source": "South China Morning Post",
-      "date": "2026-11-25T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOakRwUl9QNVliUDJJSVNoRVRpYnRMdmlHRTFxbFlBbHBtbGhLYmJSb1BqVC1SLVI4cE1tdzRURlJmQV9YaXJfYjRMYkNaLXhwYzFnNjBVeFJqeHhwcDdnRmw3SUtuZGpHQUgweThlWmlVbWp2SjQtX0NyVEIwVlphcDg1MlhIWVBTaTZsWnhMUjFONExxVUo0NTY3OGRaZGhOVG1aakhFMFNRcE4yWDJDN0ViSHA4bmVheHVMYtIBvAFBVV95cUxOOUtCWDZVbXBXTXphZjFILVJscTRIOVlfQWQzVFNQZVF3Mm4tQ0tIZzRRYnd2dXJ0dl9EQWYtQmFhVWJxZUplQzFVMWRGVlVEX0ZKTWpPek9VMXV6cFhiVkFFN3dMbGRQVFhUX3BCQ00yTE9hRmUxaDVBZWtBZnNqSS1vYl82QnQ5Zk1pdVhyblJHcHYteVFoWUVyNllfMWx6cFBqcVRIcjhCU1hPZ1VBZExJZEgxbmF5T0JvRA?oc=5"
-    },
-    {
       "headline": "Does a crummy economy threaten China’s social contract?",
       "summary": "",
       "source": "The Economist",
       "date": "2026-11-23T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkZ6Q3FPbzIwSDBQVnY3SFc0Y0tDSUlXdzNLLXBLMzdwYkZBaXAxYUN1cTRLYjg4THVtVk1od3ZvSFpUNGdwaEs3ZVBkelZDMkJWc3hnR25yRV9nbi1iMkVFWDItNmtXLTViOXRmLThxSG5fZ3VzV1I1VnJIQUlJTU05bE5Cc1UyNF9uN3hlYW50U1NKYUpPTmhmMkw?oc=5"
+    },
+    {
+      "headline": "Chinese state media hits out at ‘deflation trap’ warnings, defends economy",
+      "summary": "",
+      "source": "South China Morning Post",
+      "date": "2026-11-23T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeHh4c3JJUHVBakpPNlR2N0hFQXlYREI1SkVtTjAwU0JKMnBncXFNajVjaUJxWTM0NjdiMnZBRWgxVk9JNjNOb1VGRnN1ZEFlSGtQNXR3SjVVQkE4Nl9lNnhiY3ladm9WV29pWUVjSzFEaGZZVUZfXzlGd1FGMUNZT2wxQjI4U1laUnY3bzFSMzZiRUF1S1U2ZjVHejN0aHVRYkNfNEozWVlwMzloeXFVUk9nVVdwaGJUZ2NzV29QWmlFUkJMN0pxZWVCLVVpTjItUEV5UWlDONIB1wFBVV95cUxNTnNmTUVIOVczNTJpSkZNaXFERG9teE9SLXp1blpXcGFQOXllNlN4TUktODlka1BXRmlJZE1nWTg1S0JnbGVPNG5lRHQ2MHJndDN0V2R6TldZNklNVW5EZ0NFVUxrY2pCOVJsOFM3eGlPNTktbmtaamZrR2JZN3cwTHcxTk56SmlQTU8xclJGand2S2c0SXRLQlpSR0xScnRBakt5VU1DWVFCUmxOWGVrWnZzaHJQQW4xTXhILVZWTE9BUmtEQzJpaFR3YjdIWVRpWWlRc3NUOA?oc=5"
     },
     {
       "headline": "Mexico, China agree to create working group to boost trade",
@@ -54483,6 +54519,13 @@
       "source": "Fortune",
       "date": "2026-11-21T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZG5tbmx0N1dqVUw3NEtYNF9DU21hdXZNMlIzX21VV1ZrTG5wNWNlT0V2VVhhOFBsUjdHMFFaZW1sQVg1b2xZeWlodm1tREVoWTluTHhZWnMzVUl6a2JqcE5nblpZS1hlSjZRS2ZqNV95OFBTa05wUlpWMWJrUmlnTDhHazRXWEpHZW5yV1hPWGx4a21XYnZV?oc=5"
+    },
+    {
+      "headline": "China’s AI stocks lose $1.7 trillion as tech selloff deepens",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "date": "2026-11-21T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1JmaXVoTmtsN3lFbWdOSldpYU1saDFtd2pGLW1XNVdqNDRXVUdXOXVpNEJNeFowbHcxeXBLYnZzMTk0enhNNW1ySFc3SGl1TlJEMjZxWFREU3R5X3RzRjBuYlJSdXQwRXRSOGRnOG9XaWd5Zk9DQ0RtN2hBdlhJbHZKNTJJa09BTHRTZkRYOA?oc=5"
     },
     {
       "headline": "China’s $1.7 Trillion AI Rout Turns Hot Trade Into Losing Bet",
@@ -54555,13 +54598,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVEY2ZTltbjNhU0hQMjFPdnpzdDNjekkxWTg1UWZXMkhIMGxMa1EtbXRhZmxHMXRKejF3c2xNY1F4ODN1YXkzSENrOTB1eFM3eWVLb0dpeU9zc2x2eTRjU1RDMVdWR3h0SHVRT2otbjRkRVRpdFdUdzlaMk1zYjZ4amNZeXJ4dw?oc=5"
     },
     {
-      "headline": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting",
-      "summary": "",
-      "source": "Reuters",
-      "date": "2026-11-17T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5"
-    },
-    {
       "headline": "Canada and China Draw Closer with Expanded Trade Pact",
       "summary": "",
       "source": "WSJ",
@@ -54569,18 +54605,18 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmRUVkxHN0s2YlBRdWN1TElodk1UaVlzcG5ETFM2OS1HRlFIMUdWd1ZaYm9JYkNzUXZHc2N1d2xGVV95U19BWWpIejRXWWRBaUZPTHNCaF9DSm9faWdSWmVSVXdWY3hwNG1meUtkLUpCSjU2OTNsVVJ4ZUVpd05oZnZfTEpOcHZ6UGFkRlRWMWZnZw?oc=5"
     },
     {
+      "headline": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting",
+      "summary": "",
+      "source": "Reuters",
+      "date": "2026-11-17T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5"
+    },
+    {
       "headline": "Canada and China extend trade deals as Xi meets Carney ahead of APEC summit",
       "summary": "",
       "source": "Reuters",
       "date": "2026-11-17T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR3pCLU9Xd1c1amM5dzdoNy1paUJHS3lMOVdsTkp4ZEdSVG9oanlSRHcyV1Njb25xZ1lfSmFsU0JSNlR2MWVkb0owTDNRQW1zZzdqTXpYUVYzTWJUQnB2YXd0Q2g0eUhZT0lDVzdZSmd3SE1FYnNEQ0RoTWhhZDJYR2llcGlRbzJ3SlB1UXJZRmkxQkNPd2dYMVkydlR4OU96YlE?oc=5"
-    },
-    {
-      "headline": "Chinese envoy says chip equipment export curbs threaten EU-China trade thaw",
-      "summary": "",
-      "source": "Reuters",
-      "date": "2026-11-17T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRHhKT29qSUliWTg1SHhrT1JKUTJsYzVLSmZUalhkYkdEcXM0QzNzczQtVjI0dGF4cmdaOTVaaEdBbnBQR29lbGxZTUxCNlAzWnlta3V1TVFTTVFwYy11b1Q5eVRtYXpCMHZLZ0ZHRFRWWDc5ZVpOYmw1WDlkVUJFOHZ0bm1fVzh4NUdMWUlaeFd1VmIwa01LVUJOMVNtandGVUhyQXJyWXFtLWhOaC1PbndtTHlHYmJ0T1VaY1p1Y3c?oc=5"
     },
     {
       "headline": "China’s Xi calls for removing trade and investment barriers ahead of his meeting with Trump and Putin",
@@ -54702,13 +54738,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbVA4N2V0SHZ5OWtZNEdDYWlQVV82dlBKMDNqSXZFME1OaHRDWHZuanFqNUVFV3pRSkNqR0VwWVQyQk9nM05TUF9xSWNCSTEzYVpCaFpvSU9aRTFZM2x2UG5tYjZoNVN1VnYtdEp4TWV0RHR0bzFYQ1A5bnp1Yk8tOHAzOVJKRjJuMnBGMmlfLVhRQUg4STFNcGRxOHhvNjFrSnV0TlZ4dkNLazdtVHhIb2g1SmstTW8?oc=5"
     },
     {
-      "headline": "China's undervalued currency is driving its trade surplus higher",
-      "summary": "",
-      "source": "Peterson Institute for International Economics",
-      "date": "2026-11-09T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbnkzZE15TVlhc1FHU1hzOFJXNklMWERBbUpCSVNLVUw1OFdSS25xOEdZSEY5bXNjclhEWnFCcXF4WUJmUDRyTWpnMWdoMmRyWXVTYkYtUFhmellzaDJUeUladm4zcDYwWEw2eWpLVjQzZVl3c3o5VFZHM2NnM2R6YVJMS1Qtd1d6LVRkMmZtbFZtOHl3cExTTHBwNlhsZVRETVEyWk9ZLUdBQmp3dGNycQ?oc=5"
-    },
-    {
       "headline": "China extends US trade truce by two months",
       "summary": "",
       "source": "Reuters",
@@ -54723,18 +54752,18 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR3p6ZVB0VVFMcEYtamViZXlQRERkRW8yb3lmSkdLcXhab18xaE9fd0NDdUlVNkQ0ZDNLUFF0WXZSOERaTEhTRzNOYkV3T284X1VhdXktNjF1Ml9YNDFjWGJvSXE3OG90VWdUaW1YX2J1VkxySDdxRHAyNlFNdU85RlRvYw?oc=5"
     },
     {
-      "headline": "China's trade surplus soars past $1 trillion as AI boom powers exports",
-      "summary": "",
-      "source": "Reuters",
-      "date": "2026-11-09T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSkdyZ0hqUllXMmZjUVB1QnBoMXFCYWdEUldHN3hPWVo3MFNNbWlGX2dmWWVtdVVnTU5icUpXRGl3a09jSWpEN0x3VXJQQnNOZkxCbVhnREhXdWFoa25HbXIzUlZqVXVaVXd3T19HcmdxWGxHbjl5WC0zeDB5S3Q0SUxTNUREYm9lTE5IU0JJdXBSd1h5Q21uNHFfNGtqSi1tMkFmY1FDTWxEUmJ1enE3TUZSTWhYWVdjVHhoM2t0SmU4dVU?oc=5"
-    },
-    {
       "headline": "China’s Trade Surplus Surged Past $1 Trillion in October",
       "summary": "",
       "source": "WSJ",
       "date": "2026-11-09T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNEdJRlEzYnZIbVRkWi1rc252aE9SbXdwZDVnWGwtVnhfNzBKMWJRUHZDdWJlZno4MC1WVFhKc3JMQ05IUjFQQjlMcmd2QVBYNFhFaDZmMXo2WlgzU2hhQm1FYm9zZXRoLWdRazFLdUVkOXU5eU83X0VNNjNQVzhZZmpDS25FTDVSQlk1TjZtUlpZcnJZN0VaR0Nfbw?oc=5"
+    },
+    {
+      "headline": "China's trade surplus soars past $1 trillion as AI boom powers exports",
+      "summary": "",
+      "source": "Reuters",
+      "date": "2026-11-09T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSkdyZ0hqUllXMmZjUVB1QnBoMXFCYWdEUldHN3hPWVo3MFNNbWlGX2dmWWVtdVVnTU5icUpXRGl3a09jSWpEN0x3VXJQQnNOZkxCbVhnREhXdWFoa25HbXIzUlZqVXVaVXd3T19HcmdxWGxHbjl5WC0zeDB5S3Q0SUxTNUREYm9lTE5IU0JJdXBSd1h5Q21uNHFfNGtqSi1tMkFmY1FDTWxEUmJ1enE3TUZSTWhYWVdjVHhoM2t0SmU4dVU?oc=5"
     },
     {
       "headline": "China seeks high-tech upper hand in industry carrying 80% of global trade",
