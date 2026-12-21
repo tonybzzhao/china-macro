@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-20T22:32:00.866960+00:00",
+    "last_updated": "2026-12-21T02:17:54.498413+00:00",
     "notes": "Seed history assembled from public release tables (TradingEconomics, Investing.com economic calendar, NBS/PBOC releases, x-rates.com). A few series carry known data-quality flags — see per-series 'flag' field. Auto-refreshed on schedule via GitHub Actions using akshare.",
     "sources": [
       "tradingeconomics.com/china",
@@ -5262,11 +5262,11 @@
           "desc": "A private-sector survey of factory activity skewed toward smaller, export-oriented firms; above 50 signals expansion.",
           "threshold": 50,
           "refresh": {
-            "attempted_at": "2026-12-20T22:29:20.301798+00:00",
+            "attempted_at": "2026-12-21T02:15:05.878113+00:00",
             "status": "refreshed",
             "expected_month": "2026-11",
             "latest_observation": "2026-11",
-            "last_success_at": "2026-12-20T22:29:20.301798+00:00",
+            "last_success_at": "2026-12-21T02:15:05.878113+00:00",
             "last_success_source": "https://tradingeconomics.com/china/manufacturing-pmi",
             "errors": [
               "https://yun.ccxe.com.cn/api/index/pro/cxIndexTrendInfo attempt 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
@@ -54367,7 +54367,7 @@
       "summary": "",
       "source": "South China Morning Post",
       "date": "2026-12-13T21:48:20+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUW9tR1hqVjd5ZmVmb19URXRwMWtDY3JZeC01TUdnNlNoWEZlQnZ1aEI1RUZ5cXc2N3BjZ0FtVE9ZU3FSTTV5R1dHZHR0MFhiZWh4STBOODlEZ0hXZUJoMlpvQ053MFpoSjB0Rm9VN3RpNEVJb3lkb2NVSlVkMjNrMzRyMGhWaUhQbktQS1BZOFNSZjhBamdIYTU5dkNCa1pWYTQxZFdEY1VUUy1JeWxGcjZpbTJkSnZPSldTMzM4QWloaFlDNUFTWGV6QkoyQUY1TDVsV25lcG4?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUW9tR1hqVjd5ZmVmb19URXRwMWtDY3JZeC01TUdnNlNoWEZlQnZ1aEI1RUZ5cXc2N3BjZ0FtVE9ZU3FSTTV5R1dHZHR0MFhiZWh4STBOODlEZ0hXZUJoMlpvQ053MFpoSjB0Rm9VN3RpNEVJb3lkb2NVSlVkMjNrMzRyMGhWaUhQbktQS1BZOFNSZjhBamdIYTU5dkNCa1pWYTQxZFdEY1VUUy1JeWxGcjZpbTJkSnZPSldTMzM4QWloaFlDNUFTWGV6QkoyQUY1TDVsV25lcG7SAdgBQVVfeXFMT2RYTUFwV1drRXk3a3hpdlRrTFNiS3JVb3I3TEJfdktxbWJ3U2xDeVJEcVFTSUczeVk4Ry1GdE83cFlobEdVZ3h6STEybjctdElydnVNc3EycXBNV0R1b0lXNU13SXVMQXdzRGZfNkdscnRjcFlTUm1tUGJlRXRYcFV6UUhNdnlOb1BpTVAwbnZqbHJRRnJrME9FVnIxeXh4V2gybjdxd0Q4bmdPMEtzTlE1QWhTRmJtVnZ5SWpXVHBudVZOdC1GcDhPdFFjM2VBSFpzY292VW9J?oc=5"
     },
     {
       "headline": "Trump trade chief denies administration went soft on chips to maintain China truce",
@@ -54601,13 +54601,6 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVBqSVpKcUNlUkVSOURvZXJqeGljVW9pQ2VaeWVrbWNjMFZ0VG9hRGtRMTd5M2NCSXNyZ1hfTzU3T2g2eFZKaFpGbnhLSWd1eEhXaVJETnVnMUlCUnBWZm9PYkhKTkJSbXFVTFdmbVBOTTZPV2FkZUVKZlVxai03eXd5aDFlMnBWcjFTbzJ4TUNhNmtMWDk2bVYyZ01zdlliYnhSY1pBLWVTNkZwMVIyWUlIYWg?oc=5"
     },
     {
-      "headline": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
-      "summary": "",
-      "source": "Reuters",
-      "date": "2026-12-07T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5"
-    },
-    {
       "headline": "China’s November import growth hit five-year high, outpacing exports for second month",
       "summary": "",
       "source": "CNBC",
@@ -54615,11 +54608,18 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5"
     },
     {
-      "headline": "Poland’s Tusk Heads to Beijing as EU-China Trade Tensions Grow",
+      "headline": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
       "summary": "",
-      "source": "Bloomberg",
+      "source": "Reuters",
       "date": "2026-12-07T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlNZT1JKQlFKOFpiZURHem5Rd3N4LUpwelRoV1dfcmdPMVkxak1aZTRHRUpYS0tIb2Z4b0d0SFRyOGM3YkI0ZFRxWE1QYkdneXcwN2tSemkxM0c5b0xGNFN3REpRaFJJeE85VThKbjg0Z2w1SDdhOGdVU3dOSUJOdWJQNG83emtYTmdmNVc1ZGpLc0otN2lsSmo3V3FDOFY5dVVBT1NlcWhia01fdmQ0UnAzVQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5"
+    },
+    {
+      "headline": "China’s trade surplus is on track for a record year as November exports soar",
+      "summary": "",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "date": "2026-12-07T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUGhqWWpJcUFMR1BsbENqckp5cExtY1c3VjdHVWZlOEV3QkpPRUdRWUQ5d2h6ZWpRNURrQjZiemo5a3FreERENEVQT0xvaVpOdkhyRmhWWE9lbFZZUHZXNm5Cbll4cXZtaEhrTUlnaVYxU09JNGFvSEU0dGhWNkxHOEFza3N0amhfejNkLVFNUW05OFc0aHpUVVZBMXl1ZmhVcTlmQUFUb9IBrAFBVV95cUxNYzFWNXppNUNzR0RYVmFpdEJGbVlOb0R3U3phZ0JRaFB5VExUYnlUbkktMTR3UlJuMU9mNUxzNXdET1FldTdSY1lCSVFhdUZYeks2UXdSN2dCTEhsWC1YWWgwTWxGeXd1dlQwSU45NDI5ZndZQnVnT2hWTW9YcFVyWkZDN25CMlJjdEdpcG95ZDhwLXVVWFBMTVM4UlRXMzBXeXNKczVTTnp2dmtl?oc=5"
     },
     {
       "headline": "China Affirms Monetary, Fiscal Policy Stances at Key Meeting",
