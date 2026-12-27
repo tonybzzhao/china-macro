@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-27T00:56:03.258670+00:00",
+    "last_updated": "2026-12-27T07:22:25.671069+00:00",
     "notes": "Seed history assembled from public release tables (TradingEconomics, Investing.com economic calendar, NBS/PBOC releases, x-rates.com). A few series carry known data-quality flags — see per-series 'flag' field. Auto-refreshed on schedule via GitHub Actions using akshare.",
     "sources": [
       "tradingeconomics.com/china",
@@ -5262,11 +5262,11 @@
           "desc": "A private-sector survey of factory activity skewed toward smaller, export-oriented firms; above 50 signals expansion.",
           "threshold": 50,
           "refresh": {
-            "attempted_at": "2026-12-27T00:53:24.847305+00:00",
+            "attempted_at": "2026-12-27T07:19:45.278910+00:00",
             "status": "refreshed",
             "expected_month": "2026-11",
             "latest_observation": "2026-11",
-            "last_success_at": "2026-12-27T00:53:24.847305+00:00",
+            "last_success_at": "2026-12-27T07:19:45.278910+00:00",
             "last_success_source": "https://tradingeconomics.com/china/manufacturing-pmi",
             "errors": [
               "https://yun.ccxe.com.cn/api/index/pro/cxIndexTrendInfo attempt 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
@@ -54183,6 +54183,27 @@
   },
   "news": [
     {
+      "headline": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-27T05:09:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnNJSVU5SFJzeFJlOHZQX0hyR2wtUEJsQVA0NEtkN3M2NnZfWlpQSE8zclRDYmxvQmgwM1dxbzFkLUZzVU1KbFVraVVoWmVBNGo0SkMyZjUwMU4xQ2ZlY19XWk1RTkdCS1NfM2F3bmxZUHZLSEFNWmVHNkt4QVJuempzdG85dVp6Z3hnMHFtdFY1RWk0eURV?oc=5"
+    },
+    {
+      "headline": "China’s Stock Market Group Calls for Coordinated Support: Report",
+      "summary": "",
+      "source": "Bloomberg",
+      "date": "2026-12-27T04:15:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5"
+    },
+    {
+      "headline": "3 Export Stocks With Limited China Exposure as Recession Fears Rise",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-27T04:09:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWxqb0RnRzQ1bHo5eEptWVZmVzh2NGJKdk1nX0R3UVFmUjE2TzJldDJ1dThwNno5ZW9uZVJQTWFJaTlHLUxIekF4YVJpRUpSX3ZYc2tuMm00eDdFQzlpSlZ1VDV6ZW1LQV9VOWdGSnVTZUx0djdDdWRDcUU3Q1RUTm81ZEh3VUVUbThfTWZLV2kxQXNJNXNwbUl3?oc=5"
+    },
+    {
       "headline": "The bond market warns China's economy is in freefall and recession risk is on Wall Street's radar",
       "summary": "",
       "source": "Fortune",
@@ -54204,13 +54225,6 @@
       "url": "https://www.scmp.com/news/china/article/3378469/xi-trump-putin-trilateral-ai-maths-top-10-scmp-expert-interviews-2026"
     },
     {
-      "headline": "China shares lab findings on MERS cases: WHO",
-      "summary": "",
-      "source": "Medical Xpress",
-      "date": "2026-12-25T11:50:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VT3k2SkR1am4tcnY4dk1CSjZHSnJsdVB1WFVRVFdLN1k0emYxTy02aUxxMlBFMGZfWG1nckpRSUIyNk1HSUs5aUg0cGNNZllubUlIVEdfVnhsekN0ZmJhRkxPTnI4cl9kbGVPZ2dOaTVIdw?oc=5"
-    },
-    {
       "headline": "U.S. and China extend trade truce for 6 months",
       "summary": "",
       "source": "NPR",
@@ -54230,6 +54244,13 @@
       "source": "CNBC",
       "date": "2026-12-25T05:23:17+00:00",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkJLSklFTkhlR1JCRVA2MW80YTZ1VTRWOVNMcURCMU9UcVBJWThaRTVURzNUUUtrbWM4a2RNQWhhYzYxdi1ZQTlCLUNmR3M0bVNNaWtZbkFvR3RpR0lXX3ZIOVFlUFljNHp1U2F3S2VPTnJfSWpraTBlMzZEeFktdnZYYno0MENTN0lsYjZBMHlSWm1Pb2E0QWdfX0ZMbjVaSnh4QjBVN0QyS20waTgyVl94eHVxN1ZGSHFOaHh1dEvSAcYBQVVfeXFMTnpNVUx1elM0WE91Rjg0UW5ZNWVOLTYxX0xCU0ljSUNWSXZybVZONjJCcVQ4Q1B6dlJ1VzkxdXJpVzMyTVprQmVPQ19feC1QbDVLcEN6UTYzNVFTdEx2ci1KQW9RaU5XOTN0ZmdvT2Q4eHh1R1ltcWRpRm9ibm9FUE1lcUN6V292OEZPLUp1ZmNRQ09zQWQzRDJJX1ZFNFM0VUNRYnNxT0Jhd0NWRy1nMFVUSW9CZWhaQkdyT3dUMFgydk1JWlZ3?oc=5"
+    },
+    {
+      "headline": "China plans to boost spending next year to prop up economy",
+      "summary": "",
+      "source": "Reuters",
+      "date": "2026-12-25T04:32:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZWcyMU9LUmxXMWU4NV8tSUJFbGtfdW1CWElDdVhqWkdwZnVqOF8tZUtaWENoUjBQaFJ0ZGFlbnI1NEdwX1BNSXI4eWNORlI1STNJdmJELTBjQnU4N1ozeXYwZ2hMbWtIcVdHXy0yXzcxTWtSSFFIbEhPZ1haVGpOTEZQTTdLcEt3?oc=5"
     },
     {
       "headline": "China has its own version of the K-shaped economy",
@@ -54272,13 +54293,6 @@
       "source": "Reuters",
       "date": "2026-12-24T20:15:02+00:00",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5"
-    },
-    {
-      "headline": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law",
-      "summary": "",
-      "source": "AP",
-      "date": "2026-12-24T19:02:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5"
     },
     {
       "headline": "China’s AI Dreams Meet Shanghai’s Stock Market Reality",
@@ -54400,6 +54414,13 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenBWR3Zud1VRZzhvdjJyc3hURTBNSWxfUTlXTTF2dTZSSE1HMWcwNUpKLWtBemV1cXh0RFNOWk1WaUF3V21CeFFPUlBWYlRZQmZNRHJjSUc4Y2ZmUUNBYk5wSUVDcm41S2NCb19tQUxjUkF0bVQ4TkxvZUFHRERJek4xME1JcWFQcmN0ZzltbFAzWm8wVEE?oc=5"
     },
     {
+      "headline": "U.S. and China agree to extend their trade truce for 6 months",
+      "summary": "",
+      "source": "NPR",
+      "date": "2026-12-24T06:33:05+00:00",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sNU9QYTdpSU9GUzNlejZjdnBUTk5ETlRYakVWZHZRZjJWZXdyZ0w2ak1GeC05ai1vMF9MMVJSQTJ3NW9TUVlkU1JCbG5VMTRGLWVTaXZWWXBDNFBfLUplZy1ZZ0h1aWt4a0ZyWG1lWlpqdnE5UE1vcDh0NG9XQQ?oc=5"
+    },
+    {
       "headline": "US and China Agree to Extend Trade Truce by Another Six Months",
       "summary": "",
       "source": "Bloomberg",
@@ -54475,13 +54496,6 @@
       "source": "Barron's",
       "date": "2026-12-23T19:20:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUIwdHRLNm5SZzRYZ2xZX0J5TlZMajNsSzBhWGZUUExpR0U1NEQwT3FQVnhOSll1Q1kzZ0dvdnR2LWJuNllucFJTbmhxS2hfN1RxbndPV0stbmZFWHRlTkVxUU5fQm5HZFdNaVJ1SE5ZQzgxS0JXa1BSeElIeTVzd1FaUHpmQjNob2pHS3N5N25MeDZ1N2Z4dg?oc=5"
-    },
-    {
-      "headline": "Micron Stock Isn’t Immune to a U.S.-China Trade War. Here’s Why.",
-      "summary": "",
-      "source": "Barron's",
-      "date": "2026-12-23T15:03:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlN1TVBFZ1J2WUZnS1lxRzBXNmFmWnlicG9sUGpFQ01CVS1Lc2RWNlF1cW02bFlPYmFWUlVZRkxieFNsdl9pNW04YTlqMWpZQ2pMRS0xSGJfNGlMRDB6clEwbDhDa2Z1LXZMV0o2eW5fb3FjUmlCUW9yUlZfLW10aVpn?oc=5"
     },
     {
       "headline": "Rare Earth Stocks Jump As China Vows Payback For Chip Law",
@@ -54827,13 +54841,6 @@
       "url": "https://www.scmp.com/news/china/politics/article/3377448/western-double-standards-hinder-chinas-anti-corruption-push-beijing-official-warns"
     },
     {
-      "headline": "China’s subsidies fuel global industrial policy arms race, report finds",
-      "summary": "China spends more on subsidies and other forms of industrial policy than any country in the world, although other nations, including the United States, are slowly narrowing the gap in a race for competitiveness that is r",
-      "source": "South China Morning Post",
-      "date": "2026-12-08T11:00:12+00:00",
-      "url": "https://www.scmp.com/news/china/article/3377200/chinas-subsidies-fuel-global-industrial-policy-arms-race-report-finds"
-    },
-    {
       "headline": "New Article | China’s Economy in 2027: What to Watch at the Central Economic Work Conference",
       "summary": "",
       "source": "Asia Society",
@@ -54930,13 +54937,6 @@
       "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
       "date": "2026-12-03T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCSnhmSzdrcVBiM2NGWXpoMFdubWxFSEVVb3laNWNFQVZYUjFneEVWbjhWTDdfem1BV0N1NFc0UXpEX0h3MndxeDUxUmQ3SUowNE5SQS1oQjlCbU8tYUplRkR2RnJPVHlBekFuaWo3TEF3RUxNVEpR?oc=5"
-    },
-    {
-      "headline": "China confident in achieving 2026 economic targets, premier says",
-      "summary": "",
-      "source": "Reuters",
-      "date": "2026-12-02T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVHlUTjducHJmRDJ1WGdFQ0kwYWNvNTg4cmZlU3hFR1lYb2ZadXJYcW1XSGlSbW5uNFo4SVYzOHFWdmFwQWNEcGw1SnVxM24zVU5GZ25PeWladkszT2xUd19OYThBb0k5MjlacTZnMkUxeDdsMVFUUE9BNFFxN2RBSHZHNDFUQXloMzlvSjF4a0tfNGZpZWQweXNidTNCSGw4WnNIWWU1Qk5hUnVyUlE?oc=5"
     },
     {
       "headline": "China’s communists have too much faith in the stock market",
