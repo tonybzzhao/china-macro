@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-27T14:42:52.365647+00:00",
+    "last_updated": "2026-12-27T19:53:37.762450+00:00",
     "notes": "Seed history assembled from public release tables (TradingEconomics, Investing.com economic calendar, NBS/PBOC releases, x-rates.com). A few series carry known data-quality flags — see per-series 'flag' field. Auto-refreshed on schedule via GitHub Actions using akshare.",
     "sources": [
       "tradingeconomics.com/china",
@@ -5262,11 +5262,11 @@
           "desc": "A private-sector survey of factory activity skewed toward smaller, export-oriented firms; above 50 signals expansion.",
           "threshold": 50,
           "refresh": {
-            "attempted_at": "2026-12-27T14:39:36.835518+00:00",
+            "attempted_at": "2026-12-27T19:50:55.265276+00:00",
             "status": "refreshed",
             "expected_month": "2026-11",
             "latest_observation": "2026-11",
-            "last_success_at": "2026-12-27T14:39:36.835518+00:00",
+            "last_success_at": "2026-12-27T19:50:55.265276+00:00",
             "last_success_source": "https://tradingeconomics.com/china/manufacturing-pmi",
             "errors": [
               "https://yun.ccxe.com.cn/api/index/pro/cxIndexTrendInfo attempt 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
@@ -54183,6 +54183,20 @@
   },
   "news": [
     {
+      "headline": "Stocks Rise After U.S., China Extend Trade Truce",
+      "summary": "",
+      "source": "WSJ",
+      "date": "2026-12-27T18:20:28+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5"
+    },
+    {
+      "headline": "China completes US trade barrier probes, holds back findings",
+      "summary": "",
+      "source": "Reuters",
+      "date": "2026-12-27T13:33:26+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5"
+    },
+    {
       "headline": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
       "summary": "",
       "source": "Yahoo Finance",
@@ -54223,6 +54237,13 @@
       "source": "South China Morning Post",
       "date": "2026-12-26T03:20:09+00:00",
       "url": "https://www.scmp.com/news/china/article/3378469/xi-trump-putin-trilateral-ai-maths-top-10-scmp-expert-interviews-2026"
+    },
+    {
+      "headline": "China shares lab findings on MERS cases: WHO",
+      "summary": "",
+      "source": "Medical Xpress",
+      "date": "2026-12-25T11:50:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VT3k2SkR1am4tcnY4dk1CSjZHSnJsdVB1WFVRVFdLN1k0emYxTy02aUxxMlBFMGZfWG1nckpRSUIyNk1HSUs5aUg0cGNNZllubUlIVEdfVnhsekN0ZmJhRkxPTnI4cl9kbGVPZ2dOaTVIdw?oc=5"
     },
     {
       "headline": "U.S. and China extend trade truce for 6 months",
@@ -54267,25 +54288,11 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUtBY213TEZJTlF2d0xlazV1Z2l1VkNOM2s0b05LRmQ3TUJfcGdaM3E1R3JwWkR0Z1BERFBpMVBRNzN2c290YjR4eS1YeF9FTkYxNkQ0RnpLanZpTGlhTkM1QWo0aDFWaF9wS3RKSnh5Sk1feXl4bHQyRjZRb0lBUnJoVzc2Zw?oc=5"
     },
     {
-      "headline": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-      "summary": "",
-      "source": "Reuters",
-      "date": "2026-12-24T21:39:47+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5"
-    },
-    {
       "headline": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
       "summary": "",
       "source": "Bloomberg",
       "date": "2026-12-24T21:38:18+00:00",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5"
-    },
-    {
-      "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-      "summary": "",
-      "source": "Reuters",
-      "date": "2026-12-24T20:36:53+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5"
     },
     {
       "headline": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
@@ -54314,13 +54321,6 @@
       "source": "Reuters",
       "date": "2026-12-24T16:18:21+00:00",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5"
-    },
-    {
-      "headline": "Stocks Rise After U.S., China Extend Trade Truce",
-      "summary": "",
-      "source": "WSJ",
-      "date": "2026-12-24T15:34:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5"
     },
     {
       "headline": "US and China agree to extend trade truce by six months",
@@ -54421,6 +54421,13 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenBWR3Zud1VRZzhvdjJyc3hURTBNSWxfUTlXTTF2dTZSSE1HMWcwNUpKLWtBemV1cXh0RFNOWk1WaUF3V21CeFFPUlBWYlRZQmZNRHJjSUc4Y2ZmUUNBYk5wSUVDcm41S2NCb19tQUxjUkF0bVQ4TkxvZUFHRERJek4xME1JcWFQcmN0ZzltbFAzWm8wVEE?oc=5"
     },
     {
+      "headline": "US and China agree 6-month extension to trade truce",
+      "summary": "",
+      "source": "Financial Times",
+      "date": "2026-12-24T05:28:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5"
+    },
+    {
       "headline": "US and China Agree to Extend Trade Truce by Another Six Months",
       "summary": "",
       "source": "Bloomberg",
@@ -54477,6 +54484,13 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTk9DR0hxVUFIQk1GZjg5NXNtVWt2c1J4cnJOaV9FVjZuZHpVWERLa2pKNGlodGhGWTk2dlo4VWEwVmZsMnJLUVNqWklIT0k1V05LMGRsd0tpRFJqUnlkSDBHbnhjM0FzaWhHaWRDdnlsc25SYjVkV0E1ZS1nRUdWWWkzUHlWV3NhQmlSZTlxRXY2WHRPTDVybWVRUFczeFozUWhmM1I0aWFZUjY3QkZJYTlLejg5R2NnS2xySzVoMkNETW1tZEVhMEtqcE9qRmc?oc=5"
     },
     {
+      "headline": "US and China extend trade truce by another six months",
+      "summary": "",
+      "source": "CNN",
+      "date": "2026-12-23T21:41:20+00:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5"
+    },
+    {
       "headline": "U.S. and China extend trade truce by 6 months in surprise announcement",
       "summary": "",
       "source": "NBC News",
@@ -54491,25 +54505,11 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ?oc=5"
     },
     {
-      "headline": "US and China agree 6-month extension to trade truce",
-      "summary": "",
-      "source": "Financial Times",
-      "date": "2026-12-23T21:04:43+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5"
-    },
-    {
       "headline": "China Could Ban Rare-Earth Exports. These 3 U.S.-backed Mining Stocks Are Surging.",
       "summary": "",
       "source": "Barron's",
       "date": "2026-12-23T19:20:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUIwdHRLNm5SZzRYZ2xZX0J5TlZMajNsSzBhWGZUUExpR0U1NEQwT3FQVnhOSll1Q1kzZ0dvdnR2LWJuNllucFJTbmhxS2hfN1RxbndPV0stbmZFWHRlTkVxUU5fQm5HZFdNaVJ1SE5ZQzgxS0JXa1BSeElIeTVzd1FaUHpmQjNob2pHS3N5N25MeDZ1N2Z4dg?oc=5"
-    },
-    {
-      "headline": "US rare earth miners rally after Reuters report on China export curbs",
-      "summary": "",
-      "source": "Reuters",
-      "date": "2026-12-23T18:44:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS21PdS0zUDRIelFtYjdkTHN3eWhfT09qVTc5SmJiNzNRS2tYbjI4cnpZUUg3NWpNVXcxb1JrQW1tN1hEdFA2dDZfUlFpMDdYOTZVUmt3TkJMbzV6VzVFd2dPZGN6MGpncGpwc3BtWFZRTkZjWDdKYUNOUTFMNWR1VlBwN0NFYjdEbnFXRm5yWE1tQmZhRlVBaTN2anpPVGJuNElBVlQzTkNfem9EVER3STdBeDc?oc=5"
     },
     {
       "headline": "Rare Earth Stocks Jump As China Vows Payback For Chip Law",
@@ -54624,6 +54624,13 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5"
     },
     {
+      "headline": "Analysis-China stocks lose their lustre as AI euphoria gives way to hard reality",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-18T08:35:44+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd2Z0dlZXRW1sbDVQM21ySHpFX0V0b0FVM0xXZnYtbWR2WFhJcjkzdWdibndYVHlpZWd1NzlJZ2U5d01SOVI5S3NIeGF2cXRKU3FyQmZScEFTZXpiLUZzdEZ4MlNKeE40RVJJM2ljdHB5c2pyRTUzVjUzcC03ang1eGxLOEJSR0tCWENRMnpGeEtVanAzLWJiWGhhYUVJdW8?oc=5"
+    },
+    {
       "headline": "Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads",
       "summary": "We have selected seven of the most interesting and important news stories covering US-China relations from the past few weeks. If you would like to see more of our reporting, please consider subscribing.\n1. Draft G20 tex",
       "source": "South China Morning Post",
@@ -54652,13 +54659,6 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQXd2NVhHS1RuU2lKM0hvX3pMZWUxQ2lWWEF2ZzhxVi1PWEIxQUJGbTBSc0NwbzFocGVJQzFBMTFzNTVGZ2V2NS1GMmptWGpVdjNSMktZbF9OSWw4UkRBcDc5b3pzV0E2M1JqT1RrSlNNbHFEbktjUEFxdDY4QzBTbW1SYklmUU8xakM3eG5ScEQ1bTM1dHNRd1pRZkNzQQ?oc=5"
     },
     {
-      "headline": "Beijing says it’s working on extending trade truce with the US",
-      "summary": "",
-      "source": "AP",
-      "date": "2026-12-17T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWTRveGNkNTcxeE9OSlJZUGM4NXFIYUFnRkJfanRQVk8wZFlqUlZGLVkzYWRxY3lWdDdjUFlzWktmbllPVEhqWFQ3NFExdTJUeWpsZU9UaGdqd0tLZVZwcXRvRk9namJXQkhZZWh3UG44emJydGNVRVJaTWY0cW5SMEJMVWh5Nkk?oc=5"
-    },
-    {
       "headline": "China's new measures to promote global yuan use",
       "summary": "",
       "source": "Reuters",
@@ -54678,13 +54678,6 @@
       "source": "Reuters",
       "date": "2026-12-16T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdFVG9ram1mLVBaOVQ2b1RBd2g4YkRLSFR6VzhNMklHU1gzSXBneVl3Q19jWS1ISUFnSXNfTzFqWG1iME9yS0h4WDBYZUVLYVhIbHFzTmhrei0xX0VSWjdVV1M4NHNNcy1EUVM1a0FTUm8tSDBKZWExSGdmU3B4M3NUM3FsQkJjRVNQME56NzVUc0JsZUp4QlMzbGNHd1dVV3ZZYy11NXFFdw?oc=5"
-    },
-    {
-      "headline": "China’s New Approach to Economic Retaliation",
-      "summary": "",
-      "source": "CSIS | Center for Strategic and International Studies",
-      "date": "2026-12-16T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHYzAzM05oY2hoZHl0UXRaVVFxbVlnUC0wMEw1YkMxQzZjV1FrbHZ4UVBFbW1ITVowdERlRno5c2pxdGFSOWR0NUJ5X0hMbmVaOXpJY1F0OFUwdXBBVWlpUDMtMkNsYkhNUWVITk1CWVpidW8ycXFpUFBB?oc=5"
     },
     {
       "headline": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
@@ -54713,6 +54706,13 @@
       "source": "Nikkei Asia",
       "date": "2026-12-15T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMFNuUTlFVTFoeklzQWhueHFfUHVPb25WSGViT0o4SDZUeFp4eUJieDlnODdhSms5TlQzdnoyUjF2bUVhX0pWOVpOQjRZYkwydDc1dlFZXzNhcHF5ajQ1R3g3TUtETm9rdlNYVXRBUV8wai01aFpGOGlBcDd4ZHZDcUZYZUdoSmZ5QS13VU9YX01OTXluQWlR?oc=5"
+    },
+    {
+      "headline": "US-China Trade Truce Headed for ‘Shorter’ Extensions, Greer Says",
+      "summary": "",
+      "source": "Bloomberg",
+      "date": "2026-12-15T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5"
     },
     {
       "headline": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
@@ -54888,13 +54888,6 @@
       "source": "Bloomberg",
       "date": "2026-12-08T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFdlaGxDR3ZaWUdwSlN2VkZCUjh4eEJYTTdaTjlpNHlBQk9TVG9OaWhjcHB1cnpnYTVzYjc2eWhLMzF2VzZEZmlzc1lBYWYwMXlYejMzam14LXhwTzk1SkdQYi1SMWRPYS1jSEptYk45c0tnbE44N2NIVHhOclNoclJYTmFwelllZS1zSG1SQTJoN0g4Q1VuMA?oc=5"
-    },
-    {
-      "headline": "India finds itself on the horns of a trade dilemma with China",
-      "summary": "",
-      "source": "Atlantic Council",
-      "date": "2026-12-07T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVBqSVpKcUNlUkVSOURvZXJqeGljVW9pQ2VaeWVrbWNjMFZ0VG9hRGtRMTd5M2NCSXNyZ1hfTzU3T2g2eFZKaFpGbnhLSWd1eEhXaVJETnVnMUlCUnBWZm9PYkhKTkJSbXFVTFdmbVBOTTZPV2FkZUVKZlVxai03eXd5aDFlMnBWcjFTbzJ4TUNhNmtMWDk2bVYyZ01zdlliYnhSY1pBLWVTNkZwMVIyWUlIYWg?oc=5"
     },
     {
       "headline": "China’s November import growth hit five-year high, outpacing exports for second month",
