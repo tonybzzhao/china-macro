@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2027-01-02T14:39:38.428202+00:00",
+    "last_updated": "2027-01-02T20:09:01.650836+00:00",
     "notes": "Seed history assembled from public release tables (TradingEconomics, Investing.com economic calendar, NBS/PBOC releases, x-rates.com). A few series carry known data-quality flags — see per-series 'flag' field. Auto-refreshed on schedule via GitHub Actions using akshare.",
     "sources": [
       "tradingeconomics.com/china",
@@ -5266,11 +5266,11 @@
           "desc": "A private-sector survey of factory activity skewed toward smaller, export-oriented firms; above 50 signals expansion.",
           "threshold": 50,
           "refresh": {
-            "attempted_at": "2027-01-02T14:36:56.079101+00:00",
+            "attempted_at": "2027-01-02T20:06:18.165091+00:00",
             "status": "refreshed",
             "expected_month": "2026-11",
             "latest_observation": "2026-11",
-            "last_success_at": "2027-01-02T14:36:56.079101+00:00",
+            "last_success_at": "2027-01-02T20:06:18.165091+00:00",
             "last_success_source": "https://tradingeconomics.com/china/manufacturing-pmi",
             "errors": [
               "https://yun.ccxe.com.cn/api/index/pro/cxIndexTrendInfo attempt 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
@@ -54281,6 +54281,13 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBITjQ2MF9oRm9RdndmdkI5RHY3eHRSSGZJV2ZiazNNRDZ6WlVleWpGQnV0TG9kdkVhRzdGWTNfU0hoVTBtbklLWUR2ZEZZSjUxQVVaVElfNDR2RWFzdHhwc3RJd19FY2h6VEhZYjdtMVE3N2FKeTdVZg?oc=5"
     },
     {
+      "headline": "China's GDP growth to decelerate to 4.4% in 2027, economists say",
+      "summary": "",
+      "source": "Nikkei Asia",
+      "date": "2026-12-30T06:01:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXZ4TG9hWHQxSGY3MmVfb2hDcU9Hb0dYWmRIOEM3dGFzMFhSdmtGNU1IcGdLUjFQdmtGbUNBTlNSeWVyZ3Y4QWlOcG9yS0JJbDdzRlRObkZnODBwV2RnX0FWNjZ0RUo2cXFYOEtNcE1EenpBb1pMelBTRFFZX1FKa0JaSXNCejVrbm1vdTUxMHpUcVZNRFBuLVhB?oc=5"
+    },
+    {
       "headline": "Young Chinese officials warned to put party and country ahead of career ambitions",
       "summary": "Young Chinese officials have been told not to put their own careers ahead of public service, with the Communist Party’s mouthpiece warning that thwarted ambition can lead to corruption.\nIn a commentary published on Tuesd",
       "source": "South China Morning Post",
@@ -54293,6 +54300,13 @@
       "source": "CNBC",
       "date": "2026-12-29T23:23:27+00:00",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SUnJVa1dnVGNrREI5c2MxVnVMbjBlYjZkd0t3VFp5Slo2bDNmV0JOM1ZrVUZ5MnZCaW1PLXFZWEd2SU5JNlJ4UGZEQVhrWFRXc3NrNUZNaEFhX29VVFVxV3NfYy1fRzN3NThIWldVWdIBdEFVX3lxTE5mYkRINUd0dEJ2SEZITHNvcUFFUEQtaHpacmlsUndNVGdpTk9xQUhDRHFhemFUamViMkxoSzZUQlBtX0tfOVlLc05OcURjUndrMXM1dWxHYVowcjRTU283dG5TR3UxbTR0RElfUGdsbEc4eWpB?oc=5"
+    },
+    {
+      "headline": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+      "summary": "",
+      "source": "NPR",
+      "date": "2026-12-29T10:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdm40YnU2UlJCcGhDRTRJTm5MX2JmRlVsT1BPdElRd1BRR0V4NEZmXzJiaS0wSmEzQ1ZHOHJYUlMwdkVDQm1MaDB6ak1VRVZSNFpmVUx3TUlKbkxyTk1GamZ4OXJsRjMwckJqeGljaG5TRTRVa3R6TUxsNTVqazFhTkVRUQ?oc=5"
     },
     {
       "headline": "How exposed are China’s trade, energy and mineral ties in Cuba after US strikes?",
@@ -54355,7 +54369,7 @@
       "summary": "",
       "source": "Al Jazeera",
       "date": "2026-12-28T02:11:08+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUXo2VXd0clFHd2pJUDdQYU1uLUk4OGtIZUhyc0RBS2cyNWY1UTN3cF9XaWFWcDlWYVllSzFCbFRrcnc5azNWd2lKcG53d3NzY1JDQnZ6Ui1HOU5UZWxFZGdlcUlmcGJVT0IxWGJRMGlnVGNRUUdYSlpEcWdpbEZjSTdoemtsVjZPbWoyNnhVM0pRSjJoeGsxRWRCQ1FfYWxFZi1CVmFmQWs1SEFrUDFNeTdVbw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUXo2VXd0clFHd2pJUDdQYU1uLUk4OGtIZUhyc0RBS2cyNWY1UTN3cF9XaWFWcDlWYVllSzFCbFRrcnc5azNWd2lKcG53d3NzY1JDQnZ6Ui1HOU5UZWxFZGdlcUlmcGJVT0IxWGJRMGlnVGNRUUdYSlpEcWdpbEZjSTdoemtsVjZPbWoyNnhVM0pRSjJoeGsxRWRCQ1FfYWxFZi1CVmFmQWs1SEFrUDFNeTdVb9IBuAFBVV95cUxORGM2S2w4YlpyOGxTSXVGQ2NNQndtSURZUVp2d0NKcHlTcGxHX05ic3M5cjUtRGpHSUFiNmFmTldHaHUzWC1mNEZvcUJqb2tFTjlhUDNpV1hsOVJzWnAwZDVOcGZobkxkYTM3dk5nT24tSFdoR3dsMjZaQlVkazJtOUJSWTZWbnprSVBXNElIVldpX0tpaVY2dUdpT1diSEZadzdTWnFvU0ctTUt1WkRla01fcXZid0NL?oc=5"
     },
     {
       "headline": "In U-turn, Trump says he won’t sign ‘misguided’ China chip bill but will let it become law",
@@ -54407,6 +54421,13 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzRHa2c0cnFxSWhxMFZrSUdpalhGT1FzYWpuV2lmM1czSmlyZUFNRDA1dnFkX0x3RGI0TUtuaXUtM1NwSXFHYWF2UXY3b1FKajc4am1kUHA1UXBnbHVhMC1zWXk0QlZMVjRSYzYzaWJ0Z0VDdUJGVUV0RDhIMnRUcE1sa3RKTW85YmRXcXk5U2dhcmV2?oc=5"
     },
     {
+      "headline": "US-China trade truce extension dispels fears of rare earth ban",
+      "summary": "",
+      "source": "Asia Times",
+      "date": "2026-12-25T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZWlkQzNZMGRVOURaVHlmbGhOYkVPd0xBcjZpV1hpQmdYZW82dWFjMVZqTGVMbGZPdEN2QnZDVmR2TklpZDNzc01EcF9XeTVKd3V6cWg1ZVFkRE1sa1hVQXBBLXRydWxLcF8zNk5MM0RONFBsVF9yQWNscUMtSUV6U1k1LW96Si1VUjZzbzBnbmZyV0lsa2JzdA?oc=5"
+    },
+    {
       "headline": "Expert discusses U.S. and China extending their trade agreement",
       "summary": "",
       "source": "NPR",
@@ -54419,20 +54440,6 @@
       "source": "CNBC",
       "date": "2026-12-25T05:23:17+00:00",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkJLSklFTkhlR1JCRVA2MW80YTZ1VTRWOVNMcURCMU9UcVBJWThaRTVURzNUUUtrbWM4a2RNQWhhYzYxdi1ZQTlCLUNmR3M0bVNNaWtZbkFvR3RpR0lXX3ZIOVFlUFljNHp1U2F3S2VPTnJfSWpraTBlMzZEeFktdnZYYno0MENTN0lsYjZBMHlSWm1Pb2E0QWdfX0ZMbjVaSnh4QjBVN0QyS20waTgyVl94eHVxN1ZGSHFOaHh1dEvSAcYBQVVfeXFMTnpNVUx1elM0WE91Rjg0UW5ZNWVOLTYxX0xCU0ljSUNWSXZybVZONjJCcVQ4Q1B6dlJ1VzkxdXJpVzMyTVprQmVPQ19feC1QbDVLcEN6UTYzNVFTdEx2ci1KQW9RaU5XOTN0ZmdvT2Q4eHh1R1ltcWRpRm9ibm9FUE1lcUN6V292OEZPLUp1ZmNRQ09zQWQzRDJJX1ZFNFM0VUNRYnNxT0Jhd0NWRy1nMFVUSW9CZWhaQkdyT3dUMFgydk1JWlZ3?oc=5"
-    },
-    {
-      "headline": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-      "summary": "",
-      "source": "Al Jazeera",
-      "date": "2026-12-25T05:06:03+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWRkc3p0bmRnLVNJU1E3VHA2eDRoVHBKYXdiTlp6dWxrSmtPLUdUTVp6ZG9FVG5XVkt2b2d0ZEU0STRIb1JWV1U4aTF1OG1vZUFweUI5RVBWWDNna1o0TFdUcm1ySERJNWdRUFVuSm5UUEFPWUF5em1jLUlXdkdEQ21sT1RWWVZDdnVYNzBqUzhhZWFrc2l3WE1USVZMaUxYM1MzWGVuUHBZdHNZdGpRTnU5SdIBuAFBVV95cUxNdFhfQVFtUVNnME9YYlJRUHZnSXBuU0RpR1pPOVlQN01SclpNTlVYMmlpQ0ZTOHhMV2c3MC16aWhLOEtoaWhlUVJScjEyaE1QYW93c24tVEFaRUltQ0FHXzNPUXhXX25nZGw0SHVSNUN2Mm9CdFhsdDVBZzExcHU2VHJBb0ZDdHF2cE9kUHNvMGVCZnZpYUhETnFLbzd6ZjFjaTZlUlpsMU80SVNEaG1MYjhILUlJYk9t?oc=5"
-    },
-    {
-      "headline": "US-China trade truce extension dispels fears of rare earth ban",
-      "summary": "",
-      "source": "Asia Times",
-      "date": "2026-12-24T22:29:10+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZWlkQzNZMGRVOURaVHlmbGhOYkVPd0xBcjZpV1hpQmdYZW82dWFjMVZqTGVMbGZPdEN2QnZDVmR2TklpZDNzc01EcF9XeTVKd3V6cWg1ZVFkRE1sa1hVQXBBLXRydWxLcF8zNk5MM0RONFBsVF9yQWNscUMtSUV6U1k1LW96Si1VUjZzbzBnbmZyV0lsa2JzdA?oc=5"
     },
     {
       "headline": "Stocks Rise After U.S., China Extend Trade Truce",
@@ -54517,6 +54524,13 @@
       "source": "France 24",
       "date": "2026-12-24T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXFHNWpCM1pkRjE1M0daWmVULVpHSFFTbGo3UmRwUTZTdVU1TFI3aVFFNDYxbmxxOGxHaHVidERnRWtpOXQ0dTNKVUNEZDI0cmJpUEpJUU5FVEFSNC1SVkdFX2dQb2lBRDBvbjdJaXU0OEMzOGlOczYxdjBWTnJuWlVvQjlFR0JPOEVjYldueVloelBQSVdoWTJPM1VFdDBfbTBLZWtNOThMQTV1WHlnenlUaTNhUHdILXcw?oc=5"
+    },
+    {
+      "headline": "U.S., China Extend Trade Truce to July",
+      "summary": "",
+      "source": "WSJ",
+      "date": "2026-12-24T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaUc2TVZ1ZlFYZnVwaGMyMXFxX2dyYlB1bFBKTmIwMzJydm9DQzZpWjFYMS1KeGppSmxWWGR1MXA2czhmM0V5OHZGdlVFbVFXek1VdDdLWHZZbkU4cWJyazJRZnFwTnFqTGg4UU1RV2h6N2dZYkVkOXNfcTlnLTN6endqVTJlMHk4dlE?oc=5"
     },
     {
       "headline": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
@@ -54631,18 +54645,18 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtla2x6OHlPcTdMVmVPU0c3RU9NcG5ud00tVFVIYVFLYU5CaWs4TDJtU2hIbWNnaWhGWDR3SXNMZmdyR1E1WlhwaURnd0ZKVEJVNHRMS2Fxc3pNT0tmOGZfbG9Ed0NSa0Vsc2huTDQ2bkgwbF9uQTJFUVhlZWJiUjQtTml6UHhORmU1dVFzeDdpTG0wa1F5OG9PeTdsanhpUEo5SndrczJFTXVmQXdF?oc=5"
     },
     {
-      "headline": "US, China agree to extend trade truce for another 6 months, Trump says",
-      "summary": "",
-      "source": "Yahoo Finance",
-      "date": "2026-12-23T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVgzWU5BeTBzbFlJUTM5blRtZ2w5eE1sTnJ6anZWX0RrbnhKN0R6cDl4MkFGNVNXMkNDaTV2bGpHR0I2bEJsaTFyVmlFSGxub0JwaG9CcUFTTWhqNnFrMkMxVUpEYWZtdmpPZ0UtTkd5LV9ZR2kxdk9yY0FIWnREdzlVQm9ITlRBX2JXb3BqRFR3UnpfRmxxVS0wamZtbk13dkRESGpnVURnZnA3QjNWbmhyejJnTGUxM2hnY0ZHWkEyUS1VY2QwQy11TFQ?oc=5"
-    },
-    {
       "headline": "US and China Agree to Extend Trade Truce by Another Six Months",
       "summary": "",
       "source": "Bloomberg",
       "date": "2026-12-23T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5"
+    },
+    {
+      "headline": "US, China agree to extend trade truce for another 6 months, Trump says",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-23T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVgzWU5BeTBzbFlJUTM5blRtZ2w5eE1sTnJ6anZWX0RrbnhKN0R6cDl4MkFGNVNXMkNDaTV2bGpHR0I2bEJsaTFyVmlFSGxub0JwaG9CcUFTTWhqNnFrMkMxVUpEYWZtdmpPZ0UtTkd5LV9ZR2kxdk9yY0FIWnREdzlVQm9ITlRBX2JXb3BqRFR3UnpfRmxxVS0wamZtbk13dkRESGpnVURnZnA3QjNWbmhyejJnTGUxM2hnY0ZHWkEyUS1VY2QwQy11TFQ?oc=5"
     },
     {
       "headline": "MP Materials, USA Rare Earth Stocks Surge as China Weighs Rare-Earth Export Ban",
@@ -54678,6 +54692,13 @@
       "source": "South China Morning Post",
       "date": "2026-12-23T03:20:08+00:00",
       "url": "https://www.scmp.com/news/china/diplomacy/article/3378212/peng-liyuans-fashion-soft-power-cultural-diplomacy-chinese-first-ladys-year-spotlight"
+    },
+    {
+      "headline": "Chip Stocks Fall As Congress Approves Tougher China Export Rules",
+      "summary": "",
+      "source": "Investor's Business Daily",
+      "date": "2026-12-22T21:32:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUGRidzR2SFF5aXpySk5wQ214X3lpaXc1VVRhWjFoelItN1NSQzBXN0dNNjhHUHFQTTNlamc0c2FSZlAxbmwwMUc1Yi1XNWdXaTMxOEdZVk9UbFhFaUJjTkQzUThxY0VuZjV5SlptNGtxMkY3NHRHcFlPaHlHQVR4bFBHTFRiTng3SkpTZWRlRHBwcVFqdjlFeFREZmkxdC1JY0RVSERKSQ?oc=5"
     },
     {
       "headline": "SCMP Plus’ year in review 2026",
@@ -55007,13 +55028,6 @@
       "source": "South China Morning Post",
       "date": "2026-12-07T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0VkaHVZNVp5SGw5bnZnamVrNTlUeFVYa0lqbDZ1M1A0bnQzT19BSzZWb3gwdXhrMTN3cFlNeWpLal9qYUljVy1zUUZMU0EwV1hLZjhLNVlLRjF0a215dWZ5N2NzX1cwLW41d21uUG1Sa24zV1NqSW9ScjBkMEtfNGFZOHRaSWtYOERJREFucUtDVk9IV1lHZ3hJZWFsc2ppSlRaUFFGN0I0SGp0OUVMMEEwM0xTU25mVDFDblZlOWh2REJaT01ueGFsTjBUbkphU2fSAdIBQVVfeXFMTlh3eDA0TXBsbUNlaU1YZVExTmctNGlJbmh6enFwcFRFUmE5d3ZMbUJwVnItMUE4dW9lR3pmeE5WUWhxV1h3WDRFclZ6LTRMenVzbEdHbDZocTlyRlhpTjlhVjdnejhBa2JqWGswS3ZtU1hoRE5xN1ota3FLRUtMdUlEUjN5M0QtVWt5Ym5HaS16VE40ekxQelB5TFRUY3ZFQlNQcnlBcnJFX0dDTjFzY0NkZGtid2s1Z2tqNTluUzdlVTNyODJKVk5Xck9ub1V3VktB?oc=5"
-    },
-    {
-      "headline": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners",
-      "summary": "",
-      "source": "CNN",
-      "date": "2026-12-07T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5"
     },
     {
       "headline": "China’s November import growth hit five-year high, outpacing exports for second month",
